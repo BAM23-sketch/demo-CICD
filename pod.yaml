@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: demo-kotlinapp
+  labels:
+   role: webapp
+spec:
+  containers:
+    - name: webapp
+      image: muhambo/demo-kotlinbam
+      ports:
+        - containerPort: 80
+          name: webapp
+          protocol: TCP
+             
