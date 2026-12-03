@@ -37,8 +37,11 @@ jobs:
         run: java -version
       - name: gradle build
         run: gradle build
+
+      - name: Grant execute permission to gradle wrapper
+        run: chmod +x gradlew   
       - name: gradlew build
-        run: ./gradlew build
+        run: ./gradlew clean build
       - name: docker version
         run: |
           docker -v
