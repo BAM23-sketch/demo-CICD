@@ -49,14 +49,14 @@ jobs:
           docker images -a 
       - name: docker build 
         run: |
-          docker build . -t muhambo/demo-kotlinbam:latest .
+          docker build . -t demo-kotlin1.0:latest 
           docker images -a 
       - name: docker login
         run:
           docker login -u muhambo -p ${{ secrets.DOCKERHUB_TOKEN }}
       - name: docker image push 
         run: 
-          docker push muhambo/demo-kotlinbam:latest
+          docker push muhambo/demo-kotlin1.0:latest
         
        
          
