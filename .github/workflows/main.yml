@@ -52,5 +52,6 @@ jobs:
           docker build . -t demo-kotlin2.0
           docker images -a 
       - name: docker login
-        run: docker login -u {{ secrets.dockerusername }} -p {{ secrets.dockerpassword }}
+        run: |
+          echo "${{ secrets.DOCKERPASSWORD }}" | docker login -u "${{ secrets.DOCKERUSERNAME }}" --password-stdin
          
