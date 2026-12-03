@@ -56,7 +56,7 @@ jobs:
           docker login -u muhambo -p ${{ secrets.DOCKERHUB_TOKEN }}
       - name: docker image push 
         run: 
-          docker push demo-kotlin2.0
+          docker push ${{ secrets.DOCKERHUB_USERNAME }}/demo-kotlin2.0
         
        
          
